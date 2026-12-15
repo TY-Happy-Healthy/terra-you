@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Terra & You｜數位名片</title>
+
+    <style>
+
+        /* =========================
+           1. 品牌標準色
+        ========================= */
+
+        :root {
+            --primary: #2B8A84;
+            --secondary: #1B4752;
+            --accent: #F9744F;
+            --background: #FFFAF1;
+            --muted: #536B6C;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #EAECE5;
+            color: var(--secondary);
+            font-family: Arial, "Noto Sans TC",
+                         "Microsoft JhengHei", sans-serif;
+            line-height: 1.5;
+        }
+
+        /* =========================
+           2. 數位名片主體
+        ========================= */
+
+        main {
+            max-width: 440px;
+            margin: 28px auto;
+            padding: 0 12px;
+        }
+
+        .card {
+            position: relative;
+            overflow: hidden;
+            background: var(--background);
+            border-radius: 28px;
+            box-shadow: 0 18px 55px #1B475225;
+        }
+
+        /* =========================
+           3. 品牌識別區域
+        ========================= */
+
+        .hero {
+            position: relative;
+            padding: 38px 28px 22px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .logo {
+            display: block;
+            width: 160px;
+            max-width: 65%;
+            margin: 0 auto 6px;
+            mix-blend-mode: multiply;
+        }
+
+
+
+.slogan {
+            font-size: 11px;
+            letter-spacing: 1.2px;
+            color: var(--muted);
+            margin-top: 6px;
+        }
+
+        /* =========================
+           4. 輔助圖形
+        ========================= */
+
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .circle-1 {
+            width: 135px;
+            height: 135px;
+            top: -50px;
+            left: -70px;
+            background: var(--primary);
+        }
+
+        .circle-2 {
+            width: 80px;
+            height: 80px;
+            top: -18px;
+            right: -26px;
+            background: var(--secondary);
+        }
+
+        .circle-3 {
+            width: 20px;
+            height: 20px;
+            top: 58px;
+            right: 48px;
+            background: var(--accent);
+        }
+
+        .dots {
+            position: absolute;
+            width: 77px;
+            height: 77px;
+            top: 10px;
+            left: 0;
+
+            background-image:
+                radial-gradient(
+                    var(--background) 1.5px,
+                    transparent 1.6px
+                );
+
+            background-size: 8px 8px;
+            border-radius: 50%;
+        }
+
+        /* =========================
+           5. 個人資訊
+        ========================= */
+
+        .name {
+            font-size: 29px;
+            letter-spacing: -0.7px;
+            margin: 24px 0 0;
+            line-height: 1.2;
+        }
+
+        .chinese-name {
+            font-size: 16px;
+            margin: 5px 0;
+        }
+
+        .job-title {
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .accent-line {
+            width: 35px;
+            height: 4px;
+            margin: 14px auto 0;
+            background: var(--accent);
+            border-radius: 8px;
+        }
+
+        /* =========================
+           6. 聯絡資訊
+        ========================= */
+
+        .content {
+            padding: 0 28px 24px;
+        }
+
+        .section-title {
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 1.8px;
+            color: var(--primary);
+            margin: 5px 0 10px;
+        }
+
+        .contact {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 11px 0;
+            border-bottom: 1px solid #DBE4DC;
+        }
+
+        .icon {
+            flex-shrink: 0;
+            width: 36px;
+            height: 36px;
+
+            display: grid;
+            place-items: center;
+
+            border-radius: 11px;
+            background: #E2EEEA;
+            color: var(--secondary);
+        }
+
+        .icon svg {
+            width: 19px;
+            height: 19px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.65;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .contact small {
+            display: block;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .contact strong {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .contact a {
+            color: var(--secondary);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact a:hover {
+            color: var(--primary);
+        }
+
+        /* =========================
+           7. QR Code 區域
+        ========================= */
+
+        .connect {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 24px;
+        }
+
+        .qr-code {
+            flex-shrink: 0;
+            width: 99px;
+            height: 99px;
+
+            display: grid;
+            place-content: center;
+
+            background: white;
+            border: 1px dashed #8DA9A4;
+            border-radius: 12px;
+
+            text-align: center;
+            font-size: 10px;
+            color: var(--muted);
+        }
+
+        .qr-code svg {
+            width: 34px;
+            margin: auto;
+            stroke: var(--secondary);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .connect h2 {
+            font-size: 17px;
+            margin: 0 0 4px;
+        }
+
+        .connect p {
+            font-size: 12px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        /* =========================
+           8. 功能按鈕
+        ========================= */
+
+        .actions {
+            display: grid;
+            gap: 9px;
+            margin-top: 18px;
+        }
+
+        button {
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: bold;
+
+            padding: 12px;
+            border: none;
+            border-radius: 30px;
+
+            background: var(--secondary);
+            color: white;
+
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:not(:disabled):hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        button:disabled {
+            opacity: 0.65;
+            cursor: default;
+        }
+
+        .share-button {
+            background: transparent;
+            border: 1px solid var(--primary);
+            color: var(--secondary);
+        }
+
+        .status {
+            font-size: 12px;
+            color: var(--muted);
+            text-align: center;
+            min-height: 18px;
+            margin: 8px 0 0;
+        }
+
+        /* =========================
+           9. 底部品牌流線
+        ========================= */
+
+        .wave {
+            display: block;
+            width: 100%;
+            height: 40px;
+        }
+
+        .footer {
+            background: var(--secondary);
+            color: white;
+            text-align: center;
+            padding: 16px 10px 22px;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        .note {
+            font-size: 11px;
+            color: var(--muted);
+            text-align: center;
+            margin: 14px 8px;
+        }
+
+        /* =========================
+           10. 手機響應式設計
+        ========================= */
+
+        @media (max-width: 480px) {
+
+            body {
+                background: var(--background);
+            }
+
+            main {
+                max-width: 100%;
+                margin: 0 auto;
+                padding: 0;
+            }
+
+            .card {
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .note {
+                padding: 0 12px;
+            }
+        }
+
+    
+/* 新版：品牌編輯式版面，可直接修改以下樣式 */
+body{background:#e9ede7;}
+main{max-width:480px;margin:32px auto;padding:0 14px;}
+.card{border-radius:24px;background:#fffaf1;box-shadow:0 18px 60px #1b475225;}
+.hero{padding:26px 28px 25px;text-align:center;background:#f7f1e5;border-bottom:1px solid #d9e3d9;}
+.hero::after{content:"";position:absolute;right:-85px;bottom:-110px;width:220px;height:220px;border:34px solid #2B8A84;border-radius:50%;opacity:.12;pointer-events:none;}
+.logo{width:160px;max-width:65%;margin:0 auto 6px;height:auto;}
+
+.slogan{font-size:10px;letter-spacing:1.4px;}
+.circle-1{left:-45px;right:auto;top:-45px;width:130px;height:130px;background:#1B4752;}
+.circle-2{left:55px;right:auto;top:16px;width:42px;height:42px;background:#2B8A84;}
+.circle-3{left:auto;right:28px;top:auto;bottom:65px;width:16px;height:16px;background:#F9744F;}
+.dots{left:8px;right:auto;top:8px;width:76px;height:76px;background-size:7px 7px;}
+.name{font-size:34px;margin:24px 0 2px;letter-spacing:-1.2px;}
+.chinese-name{font-size:18px;margin:0 0 3px;}
+.job-title{font-size:13px;letter-spacing:1px;color:#1b4752;}
+.accent-line{margin:14px auto 0;width:46px;height:4px;}
+.content{padding:22px 24px 12px;}
+.section-title{margin:0 0 12px;font-size:11px;letter-spacing:2px;color:#1b4752;}
+.contact{padding:10px 0;gap:12px;}
+.icon{background:#e3eee9;border-radius:50%;width:38px;height:38px;}
+.contact small{font-size:10px;letter-spacing:.5px;}
+.contact strong{font-size:14px;}
+.connect{background:#1b4752;color:#fffaf1;padding:15px;border-radius:18px;margin-top:20px;gap:14px;}
+.qr-code{width:88px;height:88px;border:0;border-radius:9px;}
+.connect h2{font-size:17px;color:white;}
+.connect p{color:#dbe9e4;font-size:12px;}
+.actions{margin-top:12px;grid-template-columns:1fr 1fr;gap:8px;}
+button{font-size:12px;padding:12px 8px;border-radius:10px;}
+button:disabled{background:#e4ede7;color:#1b4752;opacity:1;}
+.share-button{background:#2b8a84;color:white;border:0;}
+.status{min-height:0;}
+.wave{height:24px;}
+.footer{padding:10px 10px 17px;font-size:11px;}
+@media(max-width:480px){main{margin:0 auto;padding:0;}.card{border-radius:0;}.hero{padding:24px 24px 22px;}.name{font-size:31px;}.content{padding:18px 22px 12px;}}
+
+.hero > .logo, .hero > .slogan, .hero > .name, .hero > .chinese-name, .hero > .job-title, .hero > .accent-line { position: relative; z-index: 1; }
+</style>
+</head>
+
+<body>
+
+<main>
+
+    <article class="card">
+
+        <!-- 品牌識別與個人資訊 -->
+
+        <header class="hero">
+
+            <span class="circle circle-1"></span>
+            <span class="circle circle-2"></span>
+            <span class="circle circle-3"></span>
+            <span class="dots"></span>
+
+            <img class="logo" src="logo.png" alt="Terra &amp; You 品牌標誌">
+
+            <div class="slogan">
+                GROW TOGETHER, NATURALLY
+            </div>
+
+            <h1 class="name">Ting Yu Chang</h1>
+
+            <p class="chinese-name">張庭語</p>
+
+            <div class="job-title">
+                Brand Designer
+            </div>
+
+            <div class="accent-line"></div>
+
+        </header>
+
+        <!-- 聯絡資訊 -->
+
+        <section class="content">
+
+            <div class="section-title">
+                CONTACT / 聯絡資訊
+            </div>
+
+            <!-- 電話 -->
+
+            <div class="contact">
+
+                <span class="icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M5 3h4l2 5-3 2
+                            c2 4 3 5 7 7l2-3 5 2v4
+                            c-1 2-4 2-7 1
+                            C8 18 3 13 3 6
+                            c0-2 1-3 2-3z"/>
+                    </svg>
+                </span>
+
+                <div>
+                    <small>電話 PHONE</small>
+                    <strong>待填入聯絡電話</strong>
+                </div>
+
+            </div>
+
+            <!-- Email -->
+
+            <div class="contact">
+
+                <span class="icon">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="5"
+                              width="18" height="14"
+                              rx="2"/>
+                        <path d="m3 7 9 6 9-6"/>
+                    </svg>
+                </span>
+
+                <div>
+                    <small>電子郵件 EMAIL</small>
+                    <strong>待填入 Email</strong>
+                </div>
+
+            </div>
+
+            <!-- 個人網站 -->
+
+            <div class="contact">
+
+                <span class="icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"/>
+                        <ellipse cx="12" cy="12"
+                                 rx="4" ry="9"/>
+                        <path d="M3 12h18"/>
+                    </svg>
+                </span>
+
+                <div>
+                    <small>個人網站 WEBSITE</small>
+                    <strong>個人網頁籌備中</strong>
+                </div>
+
+            </div>
+
+            <!-- 社群連結 -->
+
+            <div class="contact">
+
+                <span class="icon">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="3"
+                              width="18" height="18"
+                              rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M17.5 6.5h.1"/>
+                    </svg>
+                </span>
+
+                <div>
+                    <small>社群 SOCIAL MEDIA</small>
+                    <strong>待填入社群連結</strong>
+                </div>
+
+            </div>
+
+            <!-- QR Code -->
+
+            <div class="connect">
+
+                <div class="qr-code"
+                     aria-label="QR Code 預留區，尚不可掃描">
+
+                    <svg viewBox="0 0 40 40">
+
+                        <path d="
+                            M4 4h12v12H4z
+                            M24 4h12v12H24z
+                            M4 24h12v12H4z
+                            M8 8h4v4H8z
+                            M28 8h4v4h-4z
+                            M8 28h4v4H8z
+                            M23 23h5v5h-5z
+                            M32 24h4v12H24
+                        "/>
+
+                    </svg>
+
+                    QR CODE
+                    <br>
+                    預留區
+
+                </div>
+
+                <div>
+
+                    <h2>Scan to Connect</h2>
+
+                    <p>
+                        未來連結個人網頁、設計作品與品牌介紹。
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- 功能按鈕 -->
+
+            <div class="actions">
+
+                <button disabled>
+                    作品集 · 籌備中
+                </button>
+
+                <button class="share-button" id="share">
+                    分享數位名片
+                </button>
+
+            </div>
+
+            <p class="status"
+               id="status"
+               aria-live="polite">
+            </p>
+
+        </section>
+
+        <!-- 底部輔助圖形 -->
+
+        <svg class="wave"
+             viewBox="0 0 440 40"
+             preserveAspectRatio="none">
+
+            <path d="M0 19 Q90 -15 220 18
+                     T440 8 V40 H0Z"
+                  fill="#2B8A84"/>
+
+            <path d="M0 31 Q105 5 230 31
+                     T440 21 V40 H0Z"
+                  fill="#1B4752"/>
+
+            <circle cx="380" cy="10"
+                    r="7"
+                    fill="#F9744F"/>
+
+        </svg>
+
+        <footer class="footer">
+            把自然帶進生活
+        </footer>
+
+    </article>
+
+    <p class="note">
+        數位名片設計提案｜聯絡資料與 QR Code 待正式設定
+    </p>
+
+</main>
+
+<!-- JavaScript 分享功能 -->
+
+<script>
+
+    const shareButton = document.getElementById("share");
+    const status = document.getElementById("status");
+
+    shareButton.addEventListener("click", async () => {
+
+        const cardText =
+            "Ting Yu Chang｜張庭語\n" +
+            "Brand Designer · Terra & You\n" +
+            "Grow Together, Naturally";
+
+        const shareData = {
+            title: "Terra & You 數位名片",
+            text: cardText
+        };
+
+        // 網站正式上線後，加入網頁連結
+        if (location.protocol === "https:") {
+            shareData.url = location.href;
+        }
+
+        try {
+
+            // 手機原生分享功能
+            if (navigator.share) {
+
+                await navigator.share(shareData);
+                status.textContent = "已開啟分享功能。";
+
+            }
+
+            // 電腦複製文字功能
+            else if (navigator.clipboard) {
+
+                await navigator.clipboard.writeText(cardText);
+                status.textContent = "已複製名片文字。";
+
+            }
+
+            else {
+
+                status.textContent =
+                    "請使用瀏覽器分享或截圖功能。";
+
+            }
+
+        } catch (error) {
+
+            status.textContent =
+                "可使用瀏覽器分享或截圖功能。";
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>
