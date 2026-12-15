@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terra & You | Design Portfolio</title>
+<style>
+:root{--green:#2B8A84;--dark:#1B4752;--orange:#F9744F;--paper:#FAF6ED;--muted:#536b6c;--line:#d9e3db}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--dark);font-family:Arial,'Microsoft JhengHei',sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:4px}.wrap{width:min(1120px,90%);margin:auto}.nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}.wordmark{font-size:23px;font-weight:800;white-space:nowrap;letter-spacing:-.6px}.wordmark span{color:var(--green)}.wordmark em{color:var(--orange);font-style:normal}.links{display:flex;gap:24px;align-items:center;font-size:14px}.links a:hover{color:var(--green)}.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;color:var(--dark);padding:8px 12px}.hero{position:relative;overflow:hidden;background:#eeeade;padding:90px 0}.hero:after{content:'';position:absolute;right:-130px;bottom:-230px;border:75px solid var(--green);border-radius:50%;width:480px;height:480px;opacity:.09;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;position:relative;z-index:1}.eyebrow{font-size:12px;letter-spacing:3px;font-weight:700;color:var(--green);text-transform:uppercase}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(40px,6vw,76px);line-height:1.2;letter-spacing:-2px;margin:18px 0}h2{font-size:clamp(28px,4vw,42px);line-height:1.3;margin:8px 0 18px}h3{font-size:21px;margin-bottom:8px}p{color:var(--muted)}.btn{display:inline-block;padding:12px 24px;background:var(--dark);color:white;border-radius:30px;font-size:14px;border:0}.btn:hover{background:var(--green)}.btn.light{background:var(--paper);color:var(--dark)}.placeholder{display:grid;place-items:center;text-align:center;border:1px dashed #9fb9b0;background:#e7ede5;color:var(--muted);min-height:190px;aspect-ratio:4/3;padding:20px;overflow:hidden}.placeholder span{font-size:12px;letter-spacing:2px}.placeholder strong{display:block;font-size:15px;letter-spacing:0;color:var(--dark);margin-top:5px}.hero .placeholder{border-radius:48% 48% 16px 16px;aspect-ratio:1/1;background:#e2e8dd;position:relative}.placeholder img{width:100%;height:100%;object-fit:contain;display:block}.section{padding:80px 0;border-bottom:1px solid var(--line)}.split{display:grid;grid-template-columns:1fr 1.4fr;gap:55px;align-items:start}.about .placeholder{aspect-ratio:4/3;border-radius:12px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{padding:5px 12px;border:1px solid var(--line);border-radius:25px;font-size:13px}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}.value{border-top:3px solid var(--green);padding:22px;background:#fffdf7}.value:nth-child(2){border-color:var(--dark)}.value:nth-child(3){border-color:var(--orange)}.value small{color:var(--green);letter-spacing:2px}.palette{display:flex;height:68px;overflow:hidden;border-radius:10px;margin-top:26px}.palette div{display:grid;place-items:center;color:white;font-size:12px;font-weight:bold}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.filters button{border:1px solid var(--line);background:transparent;color:var(--dark);padding:8px 15px;border-radius:30px;font-size:14px}.filters button.active{background:var(--dark);color:white;border-color:var(--dark)}.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.work{background:#fffdf7;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}.work[hidden]{display:none}.work .placeholder{border:0;border-bottom:1px dashed #9fb9b0;min-height:0}.work-text{padding:20px;flex:1}.work-text small{color:var(--green);letter-spacing:1px}.work-text p{font-size:14px;margin:0}.work-text h3{margin:8px 0}.digital{background:var(--dark);color:white}.digital p,.digital .eyebrow{color:#d2e6df}.digital .split{align-items:center}.digital .placeholder{max-width:220px;aspect-ratio:9/16;min-height:0;border-radius:22px;background:#e7ede5;margin:auto;width:100%}.contact{text-align:center}.footer{padding:24px 0;font-size:13px;color:var(--muted);text-align:center}.top{float:right}.note{font-size:13px;color:var(--muted)}
+@media(max-width:760px){.menu{display:block}.nav .wrap{flex-wrap:wrap;padding:12px 0;min-height:64px}.links{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:12px}.links.open{display:flex}.hero{padding:56px 0}.hero-grid,.split{grid-template-columns:1fr;gap:28px}.hero .placeholder{max-width:340px;width:100%;margin:auto;aspect-ratio:4/3}.section{padding:52px 0}.works-grid{grid-template-columns:repeat(2,1fr);gap:14px}.values{grid-template-columns:1fr;gap:10px}.work-text{padding:14px}.work-text h3{font-size:17px}.palette{height:55px}.palette div{font-size:10px}}@media(max-width:400px){.works-grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header class="nav"><div class="wrap"><a class="wordmark" href="#top"><span>Terra</span> &amp; <em>You</em></a><button class="menu" aria-expanded="false" aria-controls="nav-links">選單 ☰</button><nav class="links" id="nav-links" aria-label="主要導覽"><a href="#about">關於我</a><a href="#brand">品牌理念</a><a href="#works">設計作品</a><a href="#digital">數位名片</a><a href="#contact">聯絡資訊</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Personal Design Portfolio / 2026</div><h1>讓設計，<br>自然生長。</h1><h3>張庭語 Ting Yu Chang</h3><p>Grow Together, Naturally.<br>以自然、連結與成長為核心，探索品牌與視覺設計的可能性。</p><a class="btn" href="#works">探索設計作品 ↓</a></div><div class="placeholder"><span>HERO IMAGE<strong>首頁主視覺預留區</strong></span></div></div></section>
+<section class="section about" id="about"><div class="wrap split"><div class="placeholder"><span>PROFILE<strong>個人形象圖片預留區</strong></span></div><div><div class="eyebrow">01 / About Me</div><h2>關於我</h2><h3>張庭語 Ting Yu Chang</h3><p>在此填寫個人介紹、學習背景、設計興趣與創作方向。</p><p>在此補充個人專業能力、使用工具及未來發展目標。</p><div class="tags"><span>品牌設計</span><span>視覺設計</span><span>數位設計</span></div></div></div></section>
+<section class="section" id="brand"><div class="wrap"><div class="eyebrow">02 / Brand Identity</div><h2>大地與你 Terra &amp; You</h2><div class="split"><div class="placeholder"><span>BRAND LOGO<strong>品牌 Logo 預留區</strong></span></div><div><p>以自然環境、人與土地的連結及永續生活為核心，透過簡約、溫暖的視覺語言，讓自然融入日常生活。</p><h3>品牌標準色</h3><div class="palette"><div style="width:60%;background:#2B8A84">#2B8A84</div><div style="width:30%;background:#1B4752">#1B4752</div><div style="width:10%;background:#F9744F" title="#F9744F"></div></div><p class="note">主色 60% · 輔助色 30% · 強調色 10%（#F9744F）</p></div></div><div class="values"><div class="value"><small>NATURE</small><h3>自然</h3><p>回歸土地與生命的根源。</p></div><div class="value"><small>CONNECTION</small><h3>連結</h3><p>建立人與自然的相互關係。</p></div><div class="value"><small>GROWTH</small><h3>成長</h3><p>持續學習、創造與延續。</p></div></div></div></section>
+<section class="section" id="works"><div class="wrap"><div class="eyebrow">03 / Selected Works</div><h2>設計作品</h2><p>本學期課堂設計成果與個人創作展示。</p><div class="filters" aria-label="作品分類"><button class="active" data-filter="all" aria-pressed="true">全部作品</button><button data-filter="life" aria-pressed="false">生活美學觀察練習</button><button data-filter="space" aria-pressed="false">正負空間圖形設計</button><button data-filter="zentangle" aria-pressed="false">纏繞畫設計</button><button data-filter="color" aria-pressed="false">色彩與生活</button><button data-filter="type" aria-pressed="false">文字設計</button><button data-filter="collection" aria-pressed="false">個人蒐藏品</button><button data-filter="logo" aria-pressed="false">Logo 設計</button></div><div class="works-grid" id="works-grid"></div><noscript>請啟用 JavaScript 以顯示作品列表。</noscript></div></section>
+<section class="section digital" id="digital"><div class="wrap split"><div><div class="eyebrow">04 / Digital Business Card</div><h2>從紙本走向數位</h2><p>延續品牌識別，透過手機友善的數位名片，建立更便捷的資訊交流與分享方式。</p><a class="btn light" href="https://ty-happy-healthy.github.io/terra-you/">查看數位名片 ↗</a></div><div class="placeholder"><span>DIGITAL CARD<strong>名片截圖預留區</strong></span></div></div></section>
+<section class="section contact" id="contact"><div class="wrap"><div class="eyebrow">05 / Contact</div><h2>Let's Connect.</h2><p>讓自然成為連結，讓成長持續發生。</p><a class="btn" href="https://ty-happy-healthy.github.io/terra-you/">查看聯絡資訊</a></div></section>
+</main><footer class="footer"><div class="wrap">© 2026 Terra &amp; You · Design Portfolio <a class="top" href="#top">回到頂部 ↑</a></div></footer>
+<script>
+// 在此修改作品資料。image 留空即顯示預留框，之後可填入圖片路徑。
+const works = [
+  {
+    "category": "life",
+    "label": "生活美學觀察練習",
+    "title": "生活美學觀察練習",
+    "description": "日常生活中的美感觀察與紀錄。",
+    "image": ""
+  },
+  {
+    "category": "space",
+    "label": "正負空間圖形設計",
+    "title": "正負空間圖形設計",
+    "description": "探索圖形與留白之間的構成關係。",
+    "image": ""
+  },
+  {
+    "category": "zentangle",
+    "label": "纏繞畫設計",
+    "title": "纏繞畫設計",
+    "description": "以線條、重覆圖案與節奏進行創作。",
+    "image": ""
+  },
+  {
+    "category": "color",
+    "label": "色彩與生活",
+    "title": "色彩與生活",
+    "description": "觀察生活色彩與配色關係。",
+    "image": ""
+  },
+  {
+    "category": "type",
+    "label": "文字設計",
+    "title": "文字設計",
+    "description": "探索文字造型、排列與視覺表現。",
+    "image": ""
+  },
+  {
+    "category": "collection",
+    "label": "個人蒐藏品",
+    "title": "個人蒐藏品",
+    "description": "展示個人收藏與美感興趣。",
+    "image": ""
+  },
+  {
+    "category": "logo",
+    "label": "Logo 設計",
+    "title": "Logo 設計",
+    "description": "呈現品牌標誌、設計理念及發展歷程。",
+    "image": ""
+  }
+];
+const grid=document.querySelector('#works-grid');
+works.forEach((work,i)=>{const card=document.createElement('article');card.className='work';card.dataset.category=work.category;const visual=document.createElement('div');visual.className='placeholder';const label=document.createElement('span');label.textContent='WORK '+String(i+1).padStart(2,'0');const hint=document.createElement('strong');hint.textContent='作品圖片預留區';label.append(hint);visual.append(label);if(work.image){const img=document.createElement('img');img.alt=work.title;img.addEventListener('load',()=>{visual.replaceChildren(img)});img.src=work.image;}const content=document.createElement('div');content.className='work-text';const category=document.createElement('small');category.textContent=work.label;const title=document.createElement('h3');title.textContent=work.title;const desc=document.createElement('p');desc.textContent=work.description;content.append(category,title,desc);card.append(visual,content);grid.append(card);});
+document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});grid.querySelectorAll('.work').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.category!==button.dataset.filter;});}));
+const menu=document.querySelector('.menu'),nav=document.querySelector('.links');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+</script>
+</body>
+</html>
